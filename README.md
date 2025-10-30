@@ -1,0 +1,38 @@
+# Policy Optimization for Financial Decision-Making
+
+This repository contains the code and analysis for the project, which aims to build an intelligent system for loan approval to maximize financial return.
+
+---
+
+## Business Problem
+
+The goal is to move beyond simple default *prediction* and develop a loan approval *policy* that maximizes profit. This project compares a traditional supervised learning model (which optimizes for risk) against an offline reinforcement learning agent (which optimizes for financial return).
+
+---
+
+## 🔑 Key Findings
+
+The final analysis showed that the profit-driven Reinforcement Learning (CQL) agent was a vastly superior business policy, capturing **$4.34B** in profit. The risk-averse Supervised (XGBoost) model was overly conservative, approving only 34% of loans and capturing just **$1.95B**.
+
+| Policy / Model | Loans Approved | **Total Financial Return (Policy Value)** |
+| :--- | :---: | :---: |
+| **Historical (Approve All)** | 35,217 (100.0%) | **$4.59B** |
+| **Offline RL (CQL)** | 33,462 (95.0%) | **$4.34B** |
+| **Supervised (XGBoost)** | 12,010 (34.1%) | **$1.95B** |
+
+The supervised model failed by optimizing for a *proxy* (F1-score), while the RL model succeeded by optimizing for the *true business goal* (net profit).
+
+---
+
+## 🚀 How to Run
+
+Follow these steps to reproduce the findings:
+
+**1. Set up the Environment**
+
+Clone the repository and create a virtual environment:
+```bash
+git clone [YOUR_REPO_URL]
+cd fintech-policy-optimization
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
