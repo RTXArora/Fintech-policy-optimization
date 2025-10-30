@@ -62,19 +62,3 @@ Task 3: Model 2 (Offline RL - CQL)
 
 Task 4: Policy Evaluation and Final Comparison
 ```
-
-### 3. ✍️ Final Report (PDF)
-
-This is the detailed 2-3 page document that answers **Task 4**.
-
-1.  **Open** Google Docs or Microsoft Word.
-2.  **Copy and paste** the full analysis I helped you write (the one from **11:06 AM**).
-3.  **Structure it** using the four headings from the prompt:
-    * **1. Present Your Results** (Include the final table)
-    * **2. Explain the Difference in Metrics** (Explain AUC/F1 vs. Policy Value)
-    * **3. Compare the Policies** (Explain *why* XGBoost was too conservative and *why* CQL approved risky-but-profitable loans. Include the `disagreements` analysis).
-    * **4. Propose Future Steps** (Talk about the "Accepted" data bias, refining the reward model, and the idea of an A/B test/RCT).
-4.  **Review** it to make sure it's clear and concise (2-3 pages is the goal).
-5.  **Export** it as a **PDF**.
-
-That's it. You have all three deliverables ready to go. This is a very strong and comp
