@@ -32,7 +32,7 @@ Follow these steps to reproduce the findings:
 
 Clone the repository and create a virtual environment:
 ```bash
-git clone [YOUR_REPO_URL]
+git clone https://github.com/RTXArora/Fintech-policy-optimization.git
 cd fintech-policy-optimization
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
